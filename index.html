@@ -1,0 +1,141 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: white;
+}
+header {
+  background-color: lightyellow;
+  text-align: center;
+  font-family: Arial Black, sans-serif;
+  height: auto;
+  padding: 10px;
+}
+ul, ol {
+  list-style: none;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #000;
+}
+.nav li {
+  position: relative;
+}
+.nav li a {
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 12px;
+  display: block;
+}
+.nav li a:hover {
+  background-color: #434343;
+}
+.nav li ul {
+  display: none;
+  position: absolute;
+  min-width: 140px;
+  text-align: left;
+  z-index: 999;
+}
+.nav li:hover > ul {
+  display: block;
+}
+.nav li ul li {
+  position: relative;
+}
+.nav li ul li ul {
+  right: -140px;
+  top: 0px;
+}
+nav {
+  border: 1px solid black;
+  background-color: #000;
+  text-align: center;
+  font-family: Arial Black, sans-serif;
+}
+main {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+article {
+  margin: 15px;
+  border-radius: 20px;
+  background-color: revert;
+  text-align: center;
+  font-family: Arial Black, sans-serif;
+  width: 70%;
+}
+section {
+  border-radius: 20px;
+  background-color: lightcyan;
+  text-align: justify;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  margin: 20px auto;
+}
+aside {
+  border-radius: 20px;
+  text-align: left;
+  font-family: Arial Black, sans-serif;
+  width: 25%;
+  margin: 15px;
+  padding: 10px 15px;
+}
+footer {
+  background-color: wheat;
+  text-align: center;
+  font-family: Arial Black, sans-serif;
+  min-height: 50px;
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: 30px;
+  color: #222;
+  text-shadow: 5px 5px 10px dimgray;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: gray 5px 5px 10px;
+}
+a {
+  text-decoration: none;
+  color: black;
+  padding-left: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  article, aside {
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .nav {
+    flex-direction: column;
+  }
+
+  .nav li {
+    width: 100%;
+  }
+
+  .nav li a {
+    text-align: center;
+    padding: 15px;
+  }
+
+  aside {
+    position: static;
+  }
+}
